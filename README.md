@@ -1,16 +1,72 @@
-## Hi there 👋
 
-<!--
-**ZJBOSS1/ZJBOSS1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Hey, I'm ZJ 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Building. Learning. Exploring.
+
+I’m a technology enthusiast who enjoys learning how things work, exploring new ideas, and building useful digital projects.
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🌱 Currently learning **HTML, CSS, JavaScript, and C**.
+- 💻 Exploring software development and modern web technologies.
+- 🚀 Working on **ZJ OS**, a personal technology project.
+- 🤖 Interested in artificial intelligence and its practical applications.
+- 🎨 Enjoy exploring UI/UX design and creating better digital experiences.
+- 🔍 Always curious about new technologies, ideas, and possibilities.
+
+I believe learning is a continuous process. I'm here to improve my skills, experiment with ideas, and turn what I learn into practical projects.
+
+## 🛠️ Technologies & Skills
+
+**Currently Learning**
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-Learning-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-Learning-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-Learning-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/C-Learning-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
+</p>
+
+## 🚀 Featured Project
+
+### ZJ OS
+
+A personal project focused on exploring software development, user interfaces, and useful digital experiences.
+
+- **Repository:** [Explore ZJ OS](https://github.com/ZJBOSS1/ZJ)
+- **Live Preview:** [Visit ZJ OS](https://zjos.vercel.app/)
+
+## 🎯 Areas of Interest
+
+- Software Development
+- Artificial Intelligence
+- Web Technologies
+- UI/UX Design
+- Creative Problem-Solving
+- Exploring Emerging Technologies
+
+## 📚 Current Focus
+
+I'm focused on strengthening my programming fundamentals, improving my development skills, and gradually building projects that reflect what I learn.
+
+## 🤝 Connect
+
+I'm always open to learning from others, exchanging ideas, and exploring interesting projects.
+
+- **GitHub:** [@ZJBOSS1](https://github.com/ZJBOSS1)
+
+---
+
+<div align="center">
+
+**Building. Learning. Exploring.**
+
+*One step at a time.*
+
+</div>
