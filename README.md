@@ -1,52 +1,48 @@
-<div align="center">Hey, I'm ZJ 👋
 
-Building. Learning. Exploring.
+<div align="center">
 
-Exploring technology. Developing ideas. Building useful digital experiences.
+# Hey, I'm ZJ 👋
+
+### Building. Learning. Exploring.
 
 I’m a technology enthusiast who enjoys learning how things work, exploring new ideas, and building useful digital projects.
 
-</div>---
+</div>
 
-👨‍💻 About Me
+---
 
-- 🌱 Currently learning HTML, CSS, JavaScript, and C.
+## 👨‍💻 About Me
+
+- 🌱 Currently learning **HTML, CSS, JavaScript, and C**.
 - 💻 Exploring software development and modern web technologies.
-- 🚀 Working on ZJ OS, a personal technology project.
+- 🚀 Working on **ZJ OS**, a personal technology project.
 - 🤖 Interested in artificial intelligence and its practical applications.
 - 🎨 Enjoy exploring UI/UX design and creating better digital experiences.
 - 🔍 Always curious about new technologies, ideas, and possibilities.
 
 I believe learning is a continuous process. I'm here to improve my skills, experiment with ideas, and turn what I learn into practical projects.
 
----
+## 🛠️ Technologies & Skills
 
-🛠️ Technologies & Skills
-
-Currently Learning
+**Currently Learning**
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-Learning-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 Learning" />
-  <img src="https://img.shields.io/badge/CSS3-Learning-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3 Learning" />
-  <img src="https://img.shields.io/badge/JavaScript-Learning-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript Learning" />
-  <img src="https://img.shields.io/badge/C-Learning-A8B9CC?style=for-the-badge&logo=c&logoColor=111111" alt="C Learning" />
-</p>---
+  <img src="https://img.shields.io/badge/HTML5-Learning-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-Learning-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-Learning-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/C-Learning-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
+</p>
 
-🚀 Featured Project
+## 🚀 Featured Project
 
-<div align="center">ZJ OS
-
-A personal technology project.
+### ZJ OS
 
 A personal project focused on exploring software development, user interfaces, and useful digital experiences.
 
-""Explore Repository" (https://img.shields.io/badge/EXPLORE-ZJ_OS-22D3EE?style=for-the-badge&logo=github&logoColor=0B0F14)" (https://github.com/ZJBOSS1/ZJ)
+- **Repository:** [Explore ZJ OS](https://github.com/ZJBOSS1/ZJ)
+- **Live Preview:** [Visit ZJ OS](https://zjos.vercel.app/)
 
-""Live Preview" (https://img.shields.io/badge/LIVE-PREVIEW-A5F3FC?style=for-the-badge&logo=vercel&logoColor=0B0F14)" (https://zjos.vercel.app/)
-
-</div>---
-
-🎯 Areas of Interest
+## 🎯 Areas of Interest
 
 - Software Development
 - Artificial Intelligence
@@ -55,26 +51,22 @@ A personal project focused on exploring software development, user interfaces, a
 - Creative Problem-Solving
 - Exploring Emerging Technologies
 
----
-
-📚 Current Focus
+## 📚 Current Focus
 
 I'm focused on strengthening my programming fundamentals, improving my development skills, and gradually building projects that reflect what I learn.
 
----
-
-🤝 Connect
+## 🤝 Connect
 
 I'm always open to learning from others, exchanging ideas, and exploring interesting projects.
 
-- GitHub: "@ZJBOSS1" (https://github.com/ZJBOSS1)
+- **GitHub:** [@ZJBOSS1](https://github.com/ZJBOSS1)
 
 ---
 
-<div align="center">Building. Learning. Exploring.
+<div align="center">
 
-One step at a time.
+**Building. Learning. Exploring.**
 
-ZJBOSS1
+*One step at a time.*
 
 </div>
