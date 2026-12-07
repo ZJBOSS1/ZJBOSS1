@@ -2,22 +2,22 @@
 
 Building. Learning. Exploring.
 
-Exploring technology, developing new skills, and turning ideas into useful digital experiences.
+I'm a technology enthusiast who enjoys learning how things work, exploring new ideas, and building useful digital projects.
 
 </div>---
 
 👨‍💻 About Me
 
-I'm a technology enthusiast passionate about understanding how things work, exploring emerging technologies, and building useful digital projects.
+I'm passionate about understanding technology, exploring new possibilities, and creating useful digital experiences.
 
 - 🌱 Currently learning HTML, CSS, JavaScript, and C.
 - 💻 Exploring software development and modern web technologies.
-- 🚀 Developing ZJ OS, a personal technology project.
+- 🚀 Working on ZJ OS, a personal technology project.
 - 🤖 Interested in artificial intelligence and its practical applications.
-- 🎨 Exploring UI/UX design and better digital experiences.
+- 🎨 Exploring UI/UX design and creating better digital experiences.
 - 🔍 Always curious about new technologies, ideas, and possibilities.
 
-I believe learning is a continuous process. My goal is to strengthen my skills, experiment with ideas, and transform what I learn into practical projects.
+I believe learning is a continuous process. My goal is to improve my skills, experiment with ideas, and turn what I learn into practical projects.
 
 ---
 
@@ -62,13 +62,7 @@ ZJ OS is my personal technology project focused on software development, user in
 
 📚 Current Focus
 
-I'm currently focused on:
-
-- Strengthening programming fundamentals.
-- Improving problem-solving abilities.
-- Learning modern web development.
-- Exploring AI-powered technologies.
-- Turning creative ideas into practical projects.
+I'm focused on strengthening my programming fundamentals, improving my development skills, and gradually building projects that reflect what I learn.
 
 ---
 
